@@ -1,5 +1,5 @@
-User Story 1
-PHP
+# User Story 1
+## PHP
 Khái niệm PHP
 PHP là từ viết tắt của "PHP: Hypertext Preprocessor"
 PHP là một ngôn ngữ kịch bản mã nguồn mở được sử dụng rộng rãi
@@ -10,8 +10,8 @@ PHP dễ học và có cú pháp tương tự như nhiều ngôn ngữ lập tr�
 Cộng đồng lớn và hỗ trợ phong phú từ các thư viện giúp lập trình viên phát triển ứng dụng một cách hiệu quả.
 
 
-User Story 2
-Lavarel
+# User Story 2
+## Lavarel
 Giới thiệu về Lavarel
 Laravel là một framework phổ biến cho phát triển web, dựa trên Symfony, giúp tổ chức mã nguồn theo mô hình MVC.
 MVC giúp tách biệt dữ liệu, logic và giao diện người dùng, làm cho mã nguồn dễ quản lý và tái sử dụng.
