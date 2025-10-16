@@ -5,7 +5,7 @@ Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, 
 ### Create
 * Sử dụng CSRF Token (@csrf) để phòng chống tấn công Cross-Site Request Forgery.
 * Áp dụng Validation để kiểm tra dữ liệu trước khi thêm vào cơ sở dữ liệu.
-public function create(Request $request)
+`public function create(Request $request)
     {
         // Nếu có topic_id, hiển thị form thêm câu hỏi cho chủ đề đó
         if ($request->has('topic_id')) {
@@ -17,10 +17,10 @@ public function create(Request $request)
         
         // Nếu không có topic_id, hiển thị trang tạo câu hỏi thông thường
         return view('cauhoi');
-    }
+    }`
 ### Read
-Dữ liệu được lấy bằng phương thức all() hoặc paginate() của Eloquent.
-Ví dụ: xem danh sách người dùng, chủ đề, câu hỏi, v.v.
+* Dữ liệu được lấy bằng phương thức all() hoặc paginate() của Eloquent.
+* Ví dụ: xem danh sách người dùng, chủ đề, câu hỏi, v.v.
 public function index()
     {
         $topics = Topic::where('user_id', auth()->id())
@@ -28,7 +28,7 @@ public function index()
 
         return view('topics.index', compact('topics'));
     }
-Edit-> @CSRF,userValidate
+### Edit-> @CSRF,userValidate
 public function edit(Question $question)
     {
         abort_unless($question->topic->user_id === auth()->id(), 403);
@@ -39,4 +39,4 @@ public function edit(Question $question)
 
     // Cập nhật câu hỏi
     public function update(Request $request, Question $question)
-    {
+    
