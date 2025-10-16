@@ -4,7 +4,7 @@
 Chức năng: Cho phép bạn định nghĩa các đường dẫn (routes) mà ứng dụng sẽ xử lý.
 Phương thức HTTP: Bạn có thể sử dụng các phương thức như GET để chỉ định hành động cho từng yêu cầu.
 ### Code
-![alt](url)
+![alt][text](url)(url)
 Review
 alt
 
