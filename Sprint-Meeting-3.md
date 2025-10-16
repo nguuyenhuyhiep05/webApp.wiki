@@ -20,7 +20,9 @@ Tạo và trả về phản hồi cho người dùng, thường là HTML hoặc 
 `class ThuvienController extends Controller
 {
     public function displayThuvien(){
+
         $trangName =["Web Hoc Tap", "abc", "dggd"];
+
         return(view('Thuvien',compact('trangName')));
     }
 }`
