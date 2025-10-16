@@ -146,30 +146,3 @@ class User extends Model
         return $this->hasMany(Quiz::class);
     }
 }
-Pages 9
-Find a page…
-[Home](https://github.com/ngthanhs1/WebHocTap/wiki)
-[Aigle Work](https://github.com/ngthanhs1/WebHocTap/wiki/Aigle-Work)
-[Sprint Meeting 1](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-1)
-[Sprint Meeting 2](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-2)
-[Sprint Meeting 3](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-3)
-[Sprint Meeting 4](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4)
-[User story 8](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#user-story-8)
-[Database](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#database)
-[Model](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#model)
-[1. Khái niệm](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#1-kh%C3%A1i-ni%E1%BB%87m)
-[2. Code: Create model_Hoctap](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#2-code-create-model_hoctap)
-[3.Demo](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#3demo)
-[User story 9](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#user-story-9)
-[Migration](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#migration)
-[1. Khái niệm](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#1-kh%C3%A1i-ni%E1%BB%87m-1)
-[2. Code: Thuc hien bang code](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#2-code-thuc-hien-bang-code)
-[3.Demo](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#3demo-1)
-[User story 10](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#user-story-10)
-[Eloquent ORM](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#eloquent-orm)
-[1. Khái niệm](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#1-kh%C3%A1i-ni%E1%BB%87m-2)
-[2. Code](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-4#2-code)
-[Sprint Meeting 5](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-5)
-[Sprint Meeting 6](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-6)
-[Sprint Meeting 7](https://github.com/ngthanhs1/WebHocTap/wiki/Sprint-Meeting-7)
-Clone this wiki locally
