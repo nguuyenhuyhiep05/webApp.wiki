@@ -4,7 +4,7 @@ Người dùng có thể tạo, xem, chỉnh sửa và xóa dữ liệu (như ng
 Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, và Blade Template.
 ## Create
 Sử dụng CSRF Token (@csrf) để phòng chống tấn công Cross-Site Request Forgery.
-Áp dụng Validation để kiểm tra dữ liệu trước khi thêm vào cơ sở dữ liệu.
+ > Áp dụng Validation để kiểm tra dữ liệu trước khi thêm vào cơ sở dữ liệu.
 public function create(Request $request)
     {
         // Nếu có topic_id, hiển thị form thêm câu hỏi cho chủ đề đó
