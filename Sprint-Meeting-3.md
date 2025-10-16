@@ -4,7 +4,7 @@ Routing là cách xác định cách ứng dụng phản hồi với các yêu c
 Chức năng: Cho phép bạn định nghĩa các đường dẫn (routes) mà ứng dụng sẽ xử lý.
 Phương thức HTTP: Bạn có thể sử dụng các phương thức như GET để chỉ định hành động cho từng yêu cầu.
 ## Code
-Route::get('/Thuvien','App\Http\Controllers\ThuvienController@displayThuvien');
+`Route::get('/Thuvien','App\Http\Controllers\ThuvienController@displayThuvien');`
 Review
 <img width="827" height="171" alt="image" src="https://github.com/user-attachments/assets/d4306a87-5a87-4988-80d9-a8753e74e8e0" />
 
