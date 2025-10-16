@@ -40,7 +40,7 @@ Truyền dữ liệu dễ dàng: Cho phép gửi biến từ Controller sang Vie
 Blade Templating Engine: Cung cấp cú pháp ngắn gọn, hỗ trợ điều kiện và vòng lặp.
 Tái sử dụng: Có thể tạo template chung để dùng lại cho nhiều View, tiết kiệm thời gian và công sức.
 ### Code
-`<!DOCTYPE html>
+``<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -56,4 +56,4 @@ Tái sử dụng: Có thể tạo template chung để dùng lại cho nhiều V
           {{$trangName[2]}}
     </div>
 </body>
-</html>`
+</html>``
