@@ -17,6 +17,7 @@ Tách biệt logic: Giúp tách biệt logic xử lý yêu cầu khỏi định 
 Thực hiện các tác vụ như truy xuất dữ liệu từ cơ sở dữ liệu hoặc xác thực đầu vào của người dùng.
 Tạo và trả về phản hồi cho người dùng, thường là HTML hoặc dữ liệu JSON.
 ### Code
+
 `class ThuvienController extends Controller
 {
     public function displayThuvien(){
@@ -26,6 +27,7 @@ Tạo và trả về phản hồi cho người dùng, thường là HTML hoặc 
         return(view('Thuvien',compact('trangName')));
     }
 }`
+
 # User story 7: View
 ## Lý thuyết
 ## Định nghĩa
