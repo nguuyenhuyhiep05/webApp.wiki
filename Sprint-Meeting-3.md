@@ -5,9 +5,8 @@ Chức năng: Cho phép bạn định nghĩa các đường dẫn (routes) mà �
 Phương thức HTTP: Bạn có thể sử dụng các phương thức như GET để chỉ định hành động cho từng yêu cầu.
 ## Code
 `Route::get('/Thuvien','App\Http\Controllers\ThuvienController@displayThuvien');`
-Review
+### Review
 <img width="827" height="171" alt="image" src="https://github.com/user-attachments/assets/d4306a87-5a87-4988-80d9-a8753e74e8e0" />
-
 
 # User story 6:Controller
 ## Định nghĩa
@@ -18,13 +17,13 @@ Tách biệt logic: Giúp tách biệt logic xử lý yêu cầu khỏi định 
 Thực hiện các tác vụ như truy xuất dữ liệu từ cơ sở dữ liệu hoặc xác thực đầu vào của người dùng.
 Tạo và trả về phản hồi cho người dùng, thường là HTML hoặc dữ liệu JSON.
 ### Code
-class ThuvienController extends Controller
+`class ThuvienController extends Controller
 {
     public function displayThuvien(){
         $trangName =["Web Hoc Tap", "abc", "dggd"];
         return(view('Thuvien',compact('trangName')));
     }
-}
+}`
 # User story 7: View
 ## Lý thuyết
 ## Định nghĩa
@@ -37,7 +36,7 @@ Truyền dữ liệu dễ dàng: Cho phép gửi biến từ Controller sang Vie
 Blade Templating Engine: Cung cấp cú pháp ngắn gọn, hỗ trợ điều kiện và vòng lặp.
 Tái sử dụng: Có thể tạo template chung để dùng lại cho nhiều View, tiết kiệm thời gian và công sức.
 ### Code
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -53,4 +52,4 @@ Tái sử dụng: Có thể tạo template chung để dùng lại cho nhiều V
           {{$trangName[2]}}
     </div>
 </body>
-</html>
+</html>`
