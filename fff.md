@@ -1,1 +1,1 @@
-Route::get('/Thuvien','App\Http\Controllers\ThuvienController@displayThuvien');
+![alt](url)Route::get('/Thuvien','App\Http\Controllers\ThuvienController@displayThuvien');
