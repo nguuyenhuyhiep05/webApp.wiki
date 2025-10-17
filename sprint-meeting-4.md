@@ -132,13 +132,13 @@ class User extends Model
         'name', 'email', 'password', 'role'
     ];
 
-    // Một người dùng có thể tạo nhiều khóa học
+   
     public function courses()
     {
         return $this->hasMany(Course::class);
     }
 
-    // Một người dùng có thể làm nhiều bài quiz
+  
     public function quizzes()
     {
         return $this->hasMany(Quiz::class);
