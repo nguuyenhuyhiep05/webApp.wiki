@@ -14,7 +14,6 @@ class Question extends Model
     public function topic()   { return $this->belongsTo(Topic::class); }
     public function choices() { return $this->hasMany(Choice::class); }
 
-    // Helper: ID đáp án đúng (nếu bạn thiết kế 1 đáp án đúng)
     public function correctChoiceId(): ?int
     {
         $choice = $this->choices()->where('is_correct', true)->first();
@@ -32,7 +31,7 @@ class Question extends Model
     public function topic()   { return $this->belongsTo(Topic::class); }
     public function choices() { return $this->hasMany(Choice::class); }
 
-    // Helper: ID đáp án đúng (nếu bạn thiết kế 1 đáp án đúng)
+
     public function correctChoiceId(): ?int
     {
         $choice = $this->choices()->where('is_correct', true)->first();
@@ -71,7 +70,6 @@ class ThongKe extends Model
     public function user(){ return $this->belongsTo(User::class); }
     public function topic(){ return $this->belongsTo(Topic::class); }
 
-    // % đúng = score / total_questions * 100
     public function getAccuracyAttribute(): float
     {
         return $this->total_questions > 0
