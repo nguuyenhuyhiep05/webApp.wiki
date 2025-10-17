@@ -109,7 +109,7 @@ return new class extends Migration
     }
 };
 ### 3.Demo
-@nguuyenhuyhiep05 ➜ /workspaces/WebHocTap/Hoctap (main) $ php artisan migrate
+@nguuyenhuyhiep05 ➜ /workspaces/WebApp/Hoctap (main) $ php artisan migrate
 Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
 
    INFO  Running migrations.  
