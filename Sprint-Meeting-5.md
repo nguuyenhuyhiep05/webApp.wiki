@@ -8,7 +8,7 @@ Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, 
 > 
     >  public function create(Request $request)
 >         {
->             // Nếu có topic_id, hiển thị form thêm câu hỏi cho chủ đề đó
+>             
 >             if ($request->has('topic_id')) {
 >                 $topic = Topic::where('id', $request->topic_id)
 >                              ->where('user_id', auth()->user()->usergmail)
@@ -16,7 +16,7 @@ Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, 
 >                 return view('questions.create', compact('topic'));
 >             }
 >         
->             // Nếu không có topic_id, hiển thị trang tạo câu hỏi thông thường
+>            
 >             return view('cauhoi');
 >         }
 
@@ -38,14 +38,14 @@ Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, 
 >         $question->load('choices');
 >         return view('questions.edit', compact('question'));
 >     }
->     // Cập nhật câu hỏi
+>   
 >     public function update(Request $request, Question $question)
 >     {
 ### Update
 * Khi người dùng muốn chỉnh sửa thông tin, Laravel yêu cầu CSRF token để đảm bảo an toàn.
  * Kết hợp validation để kiểm tra dữ liệu hợp lệ trước khi lưu.
 > 
-     > // Cập nhật câu hỏi
+     > 
 > 
 >     public function update(Request $request, Question $question)
 >     {
@@ -56,15 +56,11 @@ Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, 
 >             'choices.*.content'    => ['required','string'],
 >             'choices.*.is_correct' => ['required','boolean'],
 >         ]);
->         // phải có đúng 1 đáp án đúng
->         $correctCount = collect($data['choices'])->where('is_correct', true)->count();
->         if ($correctCount !== 1) {
->             return back()->withErrors(['choices' => 'Mỗi câu hỏi phải có đúng 1 đáp án đúng.'])
->                          ->withInput();
+>       
 >         }
->         // Cập nhật câu hỏi
+>        
 >         $question->update(['content' => $data['content']]);
->         // Xóa các đáp án cũ và tạo mới
+>        
 >         $question->choices()->delete();
 >         foreach ($data['choices'] as $c) {
 >             $question->choices()->create([
@@ -78,12 +74,12 @@ Laravel hỗ trợ toàn bộ các thao tác này thông qua Controller, Model, 
 ## Delete
 * Laravel yêu cầu xác nhận @csrf và dùng phương thức DELETE.
 > 
-    > // Xóa chủ đề
+    > 
 >     public function destroy(Topic $topic)
 >     {
 >         abort_unless($topic->user_id === auth()->user()->usergmail, 403);
 > 
->         // Xóa tất cả questions và choices liên quan
+>         
 >         foreach ($topic->questions as $question) {
 >             $question->choices()->delete();
 >         }
